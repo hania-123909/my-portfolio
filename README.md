@@ -50,4 +50,4 @@ My goal is to improve my programming skills, gain practical experience, and beco
 Thank you for visiting my portfolio repository!
 Feel free to explore my projects and follow my learning journey.
 
-**Made with ❤️ by Hania**
+Thank you 😊 ♥️ 
