@@ -46,7 +46,7 @@ My goal is to improve my programming skills, gain practical experience, and beco
 ## Contact Me
 - **Name:** Hania Kaynat
 - **Location:**Mianwali Pakistan
-- **GitHub:** [Visit My GitHub](https://github.com/hania-123909)
+- **GitHub:** [Visit My GitHub](https://github.com/hania-123909https://github.com/hania-123909/my-portfolio)
 Thank you for visiting my portfolio repository!
 Feel free to explore my projects and follow my learning journey.
 
