@@ -1,11 +1,11 @@
 # Hania's Personal Portfolio
-Welcome to my Personal Portfolio Website! 👋
+Welcome to my Personal Portfolio Website! 
 This portfolio represents my skills, projects, learning journey, and interests in the field of Computer Science and Software Development.
 ##  About Me
 Hi! I'm **Hania Kaynat**, a Computer Science student at University Of Mianwali and an aspiring Software Developer.
 I have knowledge of C++ and I'm currently learning HTML, Python, Problem Solving, and Software Development.
 I enjoy learning new technologies and creating projects that improve my programming and development skills.
-##Portfolio Overview
+
 This is my personal portfolio website where I showcase my introduction, technical skills, academic projects, and contact information.
 ##  Technologies Used
 - HTML5
